@@ -15,7 +15,7 @@ The story is a time-travel romp that doesn't really do anything particularly nov
 
 ### *Monsters Of Ohio*, John Scalzi
 
-Fun little romp, not too serious, classic Scalzi. If you like Scalzi you know what you're getting into, and if you're not, it's a good taster of his style. I do tend to prefer the more *worked* examples 
+Fun little romp, not too serious, classic Scalzi. If you like Scalzi you know what you're getting into, and if you're not, it's a good taster of his style. I do tend to prefer the more *worked* examples, so maybe don't start here, unless you are specifically looking for something relatively lightweight and self-contained.
 
 ### *The Taper Man*, Nick Harkaway
 
